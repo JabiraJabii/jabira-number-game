@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Jabira's Number Game</h1>
+
+<p>Enter a number between 1 and 100</p>
+
+<input type="number" id="guess">
+
+<button onclick="checkNumber()">
+Check
+</button>
+
+<script>
+
+let secretNumber = Math.floor(Math.random() * 100) + 1;
+let score = 10;
+
+function checkNumber() {
+
+    let userNumber =
+        document.getElementById("guess").value;
+
+    if(userNumber == secretNumber) {
+
+        alert("🎉 Correct! You Win! Score: " + score);
+
+    }
+    else if(userNumber > secretNumber) {
+
+        score--;
+        alert("📈 Too High! Score: " + score);
+
+    }
+    else {
+
+        score--;
+        alert("📉 Too Low! Score: " + score);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
